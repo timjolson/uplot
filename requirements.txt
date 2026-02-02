@@ -1,0 +1,4 @@
+PyQt5
+pyqtgraph
+numpy
+qt_utils @ git+https://github.com/timjolson/qt_utils.git
