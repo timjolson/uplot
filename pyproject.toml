@@ -1,20 +1,19 @@
-[build-system]
-requires = ["setuptools>=42", "wheel"]
-build-backend = "setuptools.build_meta"
-
 [project]
 name = "uPlot"
 version = "0.1"
 description = "A plotting utility using PyQt5 and pyqtgraph."
+license = { file = "LICENSE" }
 authors = [
     { name = "timjolson", email = "3058949-timjolson@users.noreply.gitlab.com" }
 ]
 readme = "README.md"
+urls = { "Homepage" = "https://gitlab.com/timjolson/uplot" }
 requires-python = ">=3.7"
 dependencies = [
     "PyQt5",
     "pyqtgraph",
-    "numpy"
+    "numpy",
+    "qt_utils @ git+https://github.com/timjolson/qt_utils.git",
 ]
 
 [project.optional-dependencies]
@@ -23,11 +22,6 @@ test = [
     "pytest-qt"
 ]
 
-dev = [
-    "qt_utils @ git+https://github.com/timjolson/qt_utils.git",
-    "pytest",
-    "pytest-qt"
-]
-
-[tool.setuptools.packages.find]
-where = ["."]
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
