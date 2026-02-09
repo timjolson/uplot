@@ -19,7 +19,8 @@ dependencies = [
 [project.optional-dependencies]
 test = [
     "pytest",
-    "pytest-qt"
+    "pytest-qt",
+    "qt_utils @ git+https://github.com/timjolson/qt_utils.git"
 ]
 
 [build-system]
